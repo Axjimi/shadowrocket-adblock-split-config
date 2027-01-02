@@ -8,8 +8,8 @@
 https://raw.githubusercontent.com/Axjimi/shadowrocket-adblock-split-config/main/shadowrocket.conf
 
 用法：
-1. 首页 Home → + → 类型选 Subscribe，粘贴你自己的订阅链接，先把节点导进来。
-2. 底部「配置」→ 右上角 + → 粘贴上面的配置直链下载，点选启用。
+1. 先点底部「配置」。订阅节点填你自己的，不要用别人的。
+2. 右上角 + → 粘贴上面的配置直链下载，下载后点选启用打勾。
 3. 首页全局路由选「配置」，分流才生效。
 4. Manual 是总开关，想连哪个国家就在那选；HK/TW/JP/SG/US 是地区组，自动测速。国内直连，国外没在规则里的走总开关。
 
@@ -19,6 +19,18 @@ https://raw.githubusercontent.com/Axjimi/shadowrocket-adblock-split-config/main/
   - 开屏模块：https://raw.githubusercontent.com/Zoe993/MoKuai/main/modules/StartUpAds.sgmodule
   - MITM 模块：https://raw.githubusercontent.com/Voya9e/Clash-meta-Config/main/mitm-android.sgmodule
 - 证书在自己手机本地生成，不要用别人的证书。
+
+图文教程（9 步）：
+
+![第1步](guide/01-home.jpg)
+![第2步](guide/02-config.jpg)
+![第3步](guide/03-detail.jpg)
+![第4步](guide/04-https.jpg)
+![第5步](guide/05-cert.jpg)
+![第6步](guide/06-profile.jpg)
+![第7步](guide/07-about.jpg)
+![第8步](guide/08-trust.jpg)
+![第9步](guide/09-update.jpg)
 
 ## 安卓版（FlClash）
 
@@ -31,6 +43,6 @@ https://raw.githubusercontent.com/Axjimi/shadowrocket-adblock-split-config/main/
 
 ## 说明
 
-- 策略组：广告拦截默认 REJECT；苹果/微软默认直连可切换；谷歌/ChatGPT/Claude 走代理可直接选地区组。
+- 策略组：广告拦截默认 REJECT；苹果规则直接直连；微软默认直连可切换；谷歌/ChatGPT/Claude 走代理可直接选地区组。
 - 规则集引用 limbopro、blackmatrix7、Cats-Team/AdRules 等公开仓库，自动更新。
 - 去广告较全但不保证百分百，哪个 App 还漏，告诉维护者补规则。
