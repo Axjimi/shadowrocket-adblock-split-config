@@ -22,7 +22,11 @@ https://raw.githubusercontent.com/Axjimi/shadowrocket-adblock-split-config/main/
 
 图文教程（9 步）：
 
-![小火箭9步教程](guide/guide-3x3.jpg)
+![第1-3步](guide/guide-row1.jpg)
+
+![第4-6步](guide/guide-row2.jpg)
+
+![第7-9步](guide/guide-row3.jpg)
 
 ## 安卓版（FlClash）
 
