@@ -22,15 +22,7 @@ https://raw.githubusercontent.com/Axjimi/shadowrocket-adblock-split-config/main/
 
 图文教程（9 步）：
 
-![第1步](guide/01-home.jpg)
-![第2步](guide/02-config.jpg)
-![第3步](guide/03-detail.jpg)
-![第4步](guide/04-https.jpg)
-![第5步](guide/05-cert.jpg)
-![第6步](guide/06-profile.jpg)
-![第7步](guide/07-about.jpg)
-![第8步](guide/08-trust.jpg)
-![第9步](guide/09-update.jpg)
+![小火箭9步教程](guide/guide-3x3.jpg)
 
 ## 安卓版（FlClash）
 
